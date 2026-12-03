@@ -1,11 +1,11 @@
 {
-  "name": "מדידה",
-  "short_name": "מדידה",
+  "name": "חיים",
+  "short_name": "חיים",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#D21F26",
-  "theme_color": "#D21F26",
+  "background_color": "#3BA9E0",
+  "theme_color": "#3BA9E0",
   "dir": "rtl",
   "lang": "he",
   "icons": [
