@@ -29,7 +29,8 @@ button:disabled{opacity:.5}
 <script>
 var API='https://script.google.com/macros/s/AKfycbzBcyEw8Sxs59aePlKQE80EHb7PPtgMMCTPT2GRCra5_5vClEs-dtFtVMkzAYGKAIA/exec';
 var key=location.hash.replace(/^#/,'');
-try{ if(key) localStorage.setItem('k',key); else key=localStorage.getItem('k')||''; }catch(e){}
+// localStorage is shared by every page on jay13724.github.io, so the name must be unique to this app (fix-claude uses 'k')
+try{ if(key) localStorage.setItem('measure_key',key); else key=localStorage.getItem('measure_key')||''; }catch(e){}
 var $=function(i){return document.getElementById(i)};
 var now=new Date(); $('d').textContent=now.getDate()+'.'+(now.getMonth()+1);
 function show(t,ok){$('m').textContent=t;$('m').style.color=ok?'#1a7f37':'#b42318'}
